@@ -1,0 +1,75 @@
+﻿
+> ddr-generator@0.1.0 build
+> next build
+
+npm : (node:25188) Warning: 
+To load an ES module, set 
+"type": "module" in the 
+package.json or use the 
+.mjs extension.
+At line:1 char:1
++ npm run build 2>&1 | 
+Out-File -Encoding utf8 
+build_errors.txt
++ ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          
+    : NotSpecified: ((node  
+  :25188) Wa....mjs exten   
+ sion.:String) [], Remot    
+eException
+    + FullyQualifiedErrorId 
+    : NativeCommandError
+ 
+(Use `node --trace-warnings 
+...` to show where the 
+warning was created)
+ Γ¿» Failed to load 
+next.config.js, see more 
+info here https://nextjs.org
+/docs/messages/next-config-e
+rror
+
+> Build error occurred
+C:\Users\om70c\OneDrive\Desk
+top\ddr generator\ddr-genera
+tor\next.config.js:6
+export default nextConfig
+^^^^^^
+
+SyntaxError: Unexpected 
+token 'export'
+    at wrapSafe (node:intern
+al/modules/cjs/loader:1281:2
+0)
+    at Module._compile (node
+:internal/modules/cjs/loader
+:1321:27)
+    at 
+Module._extensions..js (node
+:internal/modules/cjs/loader
+:1416:10)
+    at Module.load (node:int
+ernal/modules/cjs/loader:120
+8:32)
+    at Module._load (node:in
+ternal/modules/cjs/loader:10
+24:12)
+    at cjsLoader (node:inter
+nal/modules/esm/translators:
+348:17)
+    at 
+ModuleWrap.<anonymous> (node
+:internal/modules/esm/transl
+ators:297:7)
+    at ModuleJob.run (node:i
+nternal/modules/esm/module_j
+ob:222:25)
+    at async 
+ModuleLoader.import (node:in
+ternal/modules/esm/loader:31
+6:24)
+    at async loadConfig (C:\
+Users\om70c\OneDrive\Desktop
+\ddr generator\ddr-generator
+\node_modules\next\dist\serv
+er\config.js:711:36)

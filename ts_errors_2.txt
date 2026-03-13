@@ -1,0 +1,21 @@
+﻿app/report/page.tsx(73,38): error TS2339: Property 'unitNumber' does not exist on type '{}'.
+app/report/page.tsx(74,30): error TS2339: Property 'address' does not exist on type '{}'.
+app/report/page.tsx(75,36): error TS2339: Property 'propertyType' does not exist on type '{}'.
+app/report/page.tsx(76,35): error TS2339: Property 'totalFloors' does not exist on type '{}'.
+app/report/page.tsx(77,35): error TS2339: Property 'propertyAge' does not exist on type '{}'.
+app/report/page.tsx(78,37): error TS2339: Property 'previousAudit' does not exist on type '{}'.
+app/report/page.tsx(79,39): error TS2339: Property 'previousRepairs' does not exist on type '{}'.
+app/report/page.tsx(80,38): error TS2339: Property 'inspectionDate' does not exist on type '{}'.
+app/report/page.tsx(81,35): error TS2339: Property 'inspectedBy' does not exist on type '{}'.
+app/report/page.tsx(82,39): error TS2339: Property 'inspectionScore' does not exist on type '{}'.
+lib/export/docxBuilder.ts(59,28): error TS2339: Property 'unitNumber' does not exist on type '{}'.
+lib/export/docxBuilder.ts(60,20): error TS2339: Property 'address' does not exist on type '{}'.
+lib/export/docxBuilder.ts(61,26): error TS2339: Property 'propertyType' does not exist on type '{}'.
+lib/export/docxBuilder.ts(62,25): error TS2339: Property 'totalFloors' does not exist on type '{}'.
+lib/export/docxBuilder.ts(63,25): error TS2339: Property 'propertyAge' does not exist on type '{}'.
+lib/export/docxBuilder.ts(64,38): error TS2339: Property 'previousAudit' does not exist on type '{}'.
+lib/export/docxBuilder.ts(65,33): error TS2339: Property 'previousRepairs' does not exist on type '{}'.
+lib/export/docxBuilder.ts(66,28): error TS2339: Property 'inspectionDate' does not exist on type '{}'.
+lib/export/docxBuilder.ts(67,25): error TS2339: Property 'inspectedBy' does not exist on type '{}'.
+lib/export/docxBuilder.ts(68,29): error TS2339: Property 'inspectionScore' does not exist on type '{}'.
+lib/export/docxBuilder.ts(169,19): error TS2353: Object literal may only specify known properties, and 'type' does not exist in type 'IImageOptions'.
